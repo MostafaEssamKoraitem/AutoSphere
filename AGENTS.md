@@ -1,6 +1,6 @@
 # AutoSphere
 
-اقرأ [القواعد العامة](TEAM.md) وكل ملفات المعايير قبل البدء.
+اقرأ [القواعد العامة](TEAM.md) و[خطة التسليم](MILESTONES.md) قبل البدء.
 
 واجهة Angular تتصل بـ ASP.NET Core. وحدات الورشة والمخزون والفوترة تتشارك SQL Server. النشر للبحث مؤجل عبر Outbox. أضف أدوار المخزن والمحاسب عند الوصول لمهامهما.
 
@@ -38,3 +38,16 @@ Angular → API → Workshop / Stock / Billing → SQL → Outbox → Search
 
 
 Read [engineering rules](TEAM.md) before edits. Use [TRACKER.md](TRACKER.md) and update the evidence column after verification. The offline sample is not a completed backlog item.
+
+## Delivery rules for v0.2
+
+SQL is authoritative. Use composite branch keys, a unique operation key and atomic conditional stock updates. Re-read availability inside the transaction. Never rely on the preview for actual reservation. Test two real SQL sessions competing for the last unit.
+
+Read [product](PRODUCT.md), [milestones](MILESTONES.md) and the task before coding. Keep controllers thin. Use EF Core LINQ projections and cancellation for reads. Put domain invariants in C# and database constraints. Include reviewed migration SQL and an upgrade/restore test. Use OpenAPI, typed errors and scoped authorization. Require idempotency keys for side effects and If-Match on mutable versions. Cover Angular loading, empty, denied and retry states. Run dotnet run --project PolicyChecks.csproj and the API smoke check. Record what actually ran in TRACKER. Never mark a story complete from a sample.
+
+- [AS16 • حجز الفني ومساحة الصيانة](BACKLOG.md#as16)
+- [AS17 • تسجيل وقت العمل الفعلي](BACKLOG.md#as17)
+- [AS18 • تحويل قطع بين الفروع](BACKLOG.md#as18)
+- [AS19 • الضمان وتقسيم التكلفة](BACKLOG.md#as19)
+- [AS20 • إشعارات دائنة جزئية](BACKLOG.md#as20)
+- [AS21 • مطابقة دفتر الورشة](BACKLOG.md#as21)

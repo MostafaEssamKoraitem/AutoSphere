@@ -15,3 +15,9 @@
 | [AS13](BACKLOG.md#as13) | S07 | 6 | AS12, AS04 | Planned | — |
 | [AS14](BACKLOG.md#as14) | S07 | 6 | AS10, AS11, AS13 | Planned | — |
 | [AS15](BACKLOG.md#as15) | S07 | 6 | AS14 | Planned | — |
+| [AS16](BACKLOG.md#as16) | AS-E01 | 12–20 | AS15 | Planned | — |
+| [AS17](BACKLOG.md#as17) | AS-E01 | 12–20 | AS16 | Planned | — |
+| [AS18](BACKLOG.md#as18) | AS-E02 | 12–20 | AS15 | Planned | — |
+| [AS19](BACKLOG.md#as19) | AS-E02 | 12–20 | AS15 | Planned | — |
+| [AS20](BACKLOG.md#as20) | AS-E03 | 12–20 | AS19 | Planned | — |
+| [AS21](BACKLOG.md#as21) | AS-E03 | 12–20 | AS17, AS18, AS20 | Planned | — |

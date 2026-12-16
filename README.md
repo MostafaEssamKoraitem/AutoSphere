@@ -2,6 +2,10 @@
 
 Check whether the workshop can reserve a part.
 
+**Workshop operations, inventory custody and billing controls**
+
+[Product](PRODUCT.md) · [Five milestones](MILESTONES.md) · [Delivery tracker](TRACKER.md)
+
 **Foundation preview** • ASP.NET Core 10 · Angular 21 · SQL Server
 
 The sample uses synthetic data in memory. The [sprint plan](AGENTS.md), [task specifications](BACKLOG.md) and [tracker](TRACKER.md) describe the planned v0.1 release. No production data or external services are required.
@@ -31,3 +35,7 @@ Create a disposable database named `AutoSphereDemo` and apply [001_demo.sql](dat
 ## Contributing
 
 Start at [AS01](BACKLOG.md#as01). Follow [engineering rules](TEAM.md) and [review checklist](PR.md). Scope changes to one use case and include the task ID and evidence in the pull request.
+
+## Policy regression checks
+
+Run `dotnet run --project PolicyChecks.csproj -c Release` from the repository root. This standalone executable checks the same rules used by the API sample. It exits on the first violation. SQL integration, end-to-end and load tests are separate release requirements. The extended v0.2 plan starts at AS16.

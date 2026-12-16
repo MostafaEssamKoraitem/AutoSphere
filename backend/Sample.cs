@@ -9,5 +9,7 @@ internal static class Sample
 }
 internal readonly record struct Stock(int OnHand, int Reserved)
 {
-    public bool CanReserve(int units) => units > 0 && units <= OnHand - Reserved;
+    public bool CanReserve(int units) =>
+        OnHand >= 0 && Reserved >= 0 && Reserved <= OnHand &&
+        units > 0 && units <= OnHand - Reserved;
 }
